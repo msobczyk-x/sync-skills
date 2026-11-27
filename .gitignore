@@ -1,0 +1,4 @@
+/bin/
+/sync-skills
+*.test
+*.out
